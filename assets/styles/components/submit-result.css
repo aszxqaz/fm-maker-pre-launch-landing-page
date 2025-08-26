@@ -1,0 +1,13 @@
+.submit-result {
+  font-size: 1rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-cyan-400);
+  text-align: center;
+  margin-block-start: 1rem;
+  max-width: 16rem;
+  margin-inline: auto;
+
+  &:empty {
+    display: none;
+  }
+}

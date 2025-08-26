@@ -1,0 +1,98 @@
+.hero {
+  overflow-x: clip;
+  margin-block: 2rem 5rem;
+
+  @media (min-width: 48em) {
+    margin-block: 4.5rem 6rem;
+    padding-block: 3rem;
+  }
+
+  @media (min-width: 90em) {
+    margin-block: 2.5rem 10rem;
+    padding-block: 4.375rem;
+  }
+
+  @media (min-width: 48em) {
+    background-image: url("../../images/bg-hero-squiggle.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 401px 278px;
+  }
+
+  @media (min-width: 70em) {
+    background-position: center right calc(50% + 60px);
+    background-size: 544px 378px;
+  }
+}
+
+.hero__container {
+  @media (min-width: 48em) {
+    max-width: unset;
+  }
+}
+
+.hero__wrapper {
+  width: fit-content;
+  margin: auto;
+  position: relative;
+}
+
+.hero__mobile {
+  --width: min(108%, 500px);
+  aspect-ratio: 1.774;
+  width: var(--width);
+  max-width: unset;
+  transform: translateX(calc((100vw - 100%) / 2));
+  margin-block-end: 4rem;
+
+  @media (min-width: 48em) {
+    display: none;
+  }
+}
+
+.hero__content {
+  display: grid;
+  justify-items: center;
+  row-gap: 1.5rem;
+  text-align: center;
+}
+
+.hero__scroll {
+  margin-block-start: 0.5rem;
+
+  @media (min-width: 48em) {
+    margin-block-start: 2.5rem;
+  }
+}
+
+.hero__left,
+.hero__right {
+  z-index: -1;
+
+  @media (max-width: calc(48em - 1px)) {
+    display: none;
+  }
+}
+
+.hero__left {
+  --offset-y: clamp(-3.125rem, 7.44vw - 6.7rem, 0rem);
+  --offset-x: clamp(-0.25rem, -10.95rem + 22.32vw, 9.375rem);
+
+  position: absolute;
+  right: calc(100% + var(--offset-x));
+  top: calc(50% + var(--offset-y));
+  transform: translateY(-50%);
+  width: clamp(18.75rem, 11.6rem + 14.88vw, 25rem);
+  height: clamp(21.5rem, 13.36rem + 16.96vw, 28.625rem);
+}
+
+.hero__right {
+  --offset-x: clamp(-0.75rem, -8.25rem + 15.625vw, 6.5625rem);
+
+  position: absolute;
+  left: calc(100% + var(--offset-x));
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(19.75rem, 14.18rem + 11.61vw, 24.625rem);
+  height: clamp(22.1875rem, 15.9rem + 13.1vw, 27.6875rem);
+}

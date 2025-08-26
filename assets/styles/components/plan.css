@@ -1,0 +1,54 @@
+.plan {
+  max-width: 27.8125rem;
+
+  padding-block-start: 3rem;
+  padding-block-end: clamp(2rem, 1.05rem + 4.07vw, 3rem);
+  padding-inline: clamp(1.25rem, 0.53rem + 3.05vw, 2rem);
+
+  border-radius: 0.5rem;
+  background-color: var(--color-primary);
+  color: var(--color-neutral-0);
+
+  display: grid;
+  gap: 1.5rem;
+}
+
+.plan__header {
+  display: grid;
+  gap: 1rem;
+
+  @media (min-width: 48em) {
+    gap: 1.25rem;
+  }
+}
+
+.plan__text {
+  opacity: 0.6;
+}
+
+.plan__price {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  span {
+    font-size: var(--font-size-body-400);
+    font-weight: var(--font-weight-regular);
+  }
+}
+
+.plan--featured {
+  padding-block-start: 4rem;
+  padding-block-end: clamp(2rem, 0.09rem + 8.14vw, 4rem);
+
+  background-color: var(--color-cyan-400);
+  color: var(--color-neutral-900);
+
+  .plan__heading {
+    color: var(--color-neutral-900);
+  }
+
+  .check-list {
+    --marker-color: var(--color-neutral-900);
+  }
+}

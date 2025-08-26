@@ -1,0 +1,36 @@
+.container {
+  --padding-inline: clamp(1rem, 0.05rem + 4.07vw, 2rem);
+  --max-width: 69.375rem;
+
+  margin-inline: auto;
+  max-width: min(var(--max-width), 100% - 2 * var(--padding-inline));
+
+  @media (min-width: 48em) {
+    --padding-inline: clamp(2rem, -7.5rem + 19.79vw, 10.3125rem);
+  }
+}
+
+.container-sm {
+  max-width: 33.75rem;
+  margin-inline: auto;
+}
+
+.flow > * + * {
+  margin-block-start: 1.5rem;
+}
+
+.flow-150-f {
+  --flow-spacing: clamp(0.75rem, 0.5rem + 1vw, 1rem);
+
+  @media (min-width: 48em) {
+    --flow-spacing: clamp(1rem, 0.43rem + 1.2vw, 1.5rem);
+  }
+}
+
+.flow-150 > * + * {
+  margin-block-start: 0.75rem;
+}
+
+.flow-200 > * + * {
+  margin-block-start: 1rem;
+}

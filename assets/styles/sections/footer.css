@@ -1,0 +1,53 @@
+.footer {
+  margin-block-end: 4rem;
+
+  @media (min-width: 48em) {
+    padding-block: 3.125rem;
+  }
+
+  @media (min-width: 90em) {
+    margin-block-end: 6rem;
+  }
+
+  background-image: url("../../images/bg-footer-squiggle.svg");
+  background-repeat: no-repeat;
+  background-position: top 62px center;
+  background-size: 772px 106px;
+
+  @media (min-width: 48em) {
+    background-size: 1120px 153px;
+    background-position: top center;
+  }
+
+  @media (min-width: 90em) {
+    background-size: 1664px 228px;
+  }
+}
+
+.footer__heading {
+  text-align: center;
+  margin-block-end: 2.5rem;
+}
+
+.footer__form {
+  display: flex;
+  flex-direction: column;
+  margin-inline: auto;
+  gap: 1.25rem;
+  max-width: 20rem;
+
+  @media (min-width: 48em) {
+    flex-direction: row;
+    justify-content: center;
+    max-width: unset;
+  }
+}
+
+.footer__input {
+  width: 100%;
+  max-width: 20rem;
+
+  input {
+    width: 100%;
+  }
+}

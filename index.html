@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assets/styles/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+  <title>Frontend Mentor | Maker pre-launch landing page</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__row">
+        <h1 class="visually-hidden">Maker</h1>
+        <a href="#" class="header__home" aria-label="Home page">
+          <img class="header__logo" width="140" height="35" src="./assets/images/logo.svg" alt="Maker Logo">
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero__wrapper">
+        <img class="hero__mobile" src="./assets/images/illustration-hero-mobile.png" alt="" aria-hidden="true">
+        <div class="hero__container container">
+          <div class="hero__content container-sm">
+            <h2 class="hero__heading heading heading--xl-f">
+              Get paid for the work<br>you <span class="color-secondary">love</span> to do.
+            </h2>
+            <p class="hero__text">
+              The 9-5 grind is so last century. We believe in living life on your own terms. Whether you’re looking to
+              escape the rat race or set up a side hustle, we’ve got you covered.
+            </p>
+            <img class="hero__scroll" src="./assets/images/icon-scroll.svg" alt="Scroll" />
+          </div>
+          <img class="hero__left" src="./assets/images/illustration-hero-left.svg" alt="" aria-hidden="true">
+          <img class="hero__right" src="./assets/images/illustration-hero-right.svg" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2 class="visually-hidden">Our features</h2>
+      <ul class="features__list">
+        <li class="features__item">
+          <img class="features__image" src="./assets/images/illustration-passions.svg" alt="" aria-hidden="true">
+          <div class="features__body">
+            <h3 class="features__heading heading heading--sm">
+              Indulge your passions
+            </h3>
+            <p class="features__text">
+              Your passions shouldn't be just for the weekend. Earn a living doing what you love.
+            </p>
+          </div>
+        </li>
+
+        <li class="features__item">
+          <img class="features__image" src="./assets/images/illustration-financial-freedom.svg" alt=""
+            aria-hidden="true">
+          <div class="features__body">
+            <h3 class="features__heading heading heading--sm">
+              Gain financial freedom
+            </h3>
+            <p class="features__text">
+              Start making money work for you. There’s nothing quite like earning while you sleep.
+            </p>
+          </div>
+        </li>
+
+        <li class="features__item">
+          <img class="features__image" src="./assets/images/illustration-lifestyle.svg" alt="" aria-hidden="true">
+          <div class="features__body">
+            <h3 class="features__heading heading heading--sm">
+              Choose your lifestyle
+            </h3>
+            <p class="features__text">
+              Own your daily schedule. Fancy a lie-in? Go for it! Take charge of your week.
+            </p>
+          </div>
+        </li>
+
+        <li class="features__item">
+          <img class="features__image" src="./assets/images/illustration-work-anywhere.svg" alt="" aria-hidden="true">
+          <div class="features__body">
+            <h3 class="features__heading heading heading--sm">
+              Work from anywhere
+            </h3>
+            <p class="features__text">
+              Selling online means not being pinned down. Want to work AND travel? Go for it!
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="pricing container">
+      <div class="pricing__header container-sm flow">
+        <h2 class="pricing__heading heading heading--lg">
+          Our pricing plans
+        </h2>
+        <p class="pricing__text">
+          We only make money when our creators make money. Our plans are always affordable, and it’s
+          completely free to get started.
+        </p>
+      </div>
+      <ul class="pricing__plans">
+        <li class="pricing__plan plan">
+          <div class="plan__header">
+            <h3 class="plan__heading heading heading--sm">Dip your toe</h3>
+            <p class="plan__text">Just getting started? No problem at all! Our free plan will take you a long
+              way.</p>
+          </div>
+          <p class="plan__price heading heading--lg">Free</p>
+          <ul class="check-list flow-150">
+            <li class="check-list__item">Unlimited products</li>
+            <li class="check-list__item">Basic analytics</li>
+            <li class="check-list__item">Limited marketplace exposure</li>
+            <li class="check-list__item">10% fee per transaction</li>
+          </ul>
+        </li>
+        <li class="pricing__plan plan plan--featured">
+          <div class="plan__header">
+            <h3 class="plan__heading heading heading--sm">
+              Dive right in
+            </h3>
+            <p class="plan__text">
+              Ready for the big time? Our paid plan will help you take your business to the next level.
+            </p>
+          </div>
+          <p class="plan__price heading heading--lg">$25.00 <span>/ month</span></p>
+          <ul class="check-list flow-150">
+            <li class="check-list__item">Unlimited products</li>
+            <li class="check-list__item">Basic analytics</li>
+            <li class="check-list__item">Limited marketplace exposure</li>
+            <li class="check-list__item">10% fee per transaction</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__layout container">
+      <h2 class="footer__heading heading container-sm">Get notified when we launch</h2>
+      <form id="notification-form" class="footer__form" action="post" novalidate>
+        <div class="footer__input">
+          <input name="email" class="input" type="email" placeholder="Email address" required>
+          <p class="input-error" aria-hidden="true"></p>
+        </div>
+        <button id="submit" class="footer__button button" type="submit">Get notified</button>
+      </form>
+      <p id="submit-result" class="submit-result" aria-hidden="true"></p>
+    </div>
+  </footer>
+
+  <script src="./assets/scripts/submit.js"></script>
+</body>
+
+</html>

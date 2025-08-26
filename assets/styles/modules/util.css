@@ -1,0 +1,27 @@
+.rounded-600 {
+  border-radius: 3rem;
+}
+
+.rounded-100 {
+  border-radius: 0.5rem;
+}
+
+.rounded-999 {
+  border-radius: 100vw;
+}
+
+.opacity-60 {
+  opacity: 0.6;
+}
+
+.visually-hidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: auto;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  white-space: nowrap;
+}

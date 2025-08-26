@@ -1,0 +1,31 @@
+.input {
+  font: inherit;
+  height: 2.8125rem;
+  background-color: var(--color-blue-800);
+  border: 1px solid var(--color-blue-800);
+  color: var(--color-neutral-0);
+  font-weight: var(--font-weight-bold);
+  border-radius: 100vw;
+  padding-inline: 1.3334em;
+
+  transition: border-color 0.3s;
+
+  ::placeholder {
+    color: var(--color-blue-500);
+  }
+
+  &:focus-visible {
+    border-color: var(--color-cyan-400);
+    outline: none;
+  }
+}
+
+.input-error {
+  font-size: 0.75rem;
+  color: var(--color-red-400);
+  margin-block-start: 0.5rem;
+
+  &:empty {
+    display: none;
+  }
+}

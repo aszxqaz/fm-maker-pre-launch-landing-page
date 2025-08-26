@@ -1,0 +1,53 @@
+:root {
+  --color-neutral-900: rgb(8, 12, 32);
+  --color-neutral-400: rgb(119, 127, 152);
+  --color-neutral-0: rgb(255, 255, 255);
+
+  --color-cyan-400: rgb(62, 233, 229);
+  --color-red-400: rgb(255, 41, 101);
+  --color-blue-800: rgb(9, 63, 104);
+  --color-blue-grey-500: rgb(107, 140, 164);
+
+  --color-primary: var(--color-blue-800);
+}
+
+body {
+  background-color: var(--color-neutral-900);
+  color: var(--color-neutral-400);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-neutral-0);
+}
+
+.bg-primary {
+  background-color: var(--color-blue-800);
+}
+
+.bg-secondary {
+  background-color: var(--color-cyan-400);
+}
+
+.color-primary {
+  color: var(--color-blue-800);
+}
+
+.color-secondary {
+  color: var(--color-cyan-400);
+}
+
+.color-n-900 {
+  color: var(--color-neutral-900);
+}
+
+.color-n-0 {
+  color: var(--color-neutral-0);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-red-400);
+  outline-offset: 3px;
+}

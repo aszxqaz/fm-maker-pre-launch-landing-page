@@ -1,0 +1,22 @@
+.header {
+  padding-block: clamp(2rem, 1.05rem + 4.07vw, 3rem);
+
+  @media (min-width: 48em) {
+    padding-block: clamp(3rem, 0.71rem + 4.76vw, 5rem);
+  }
+}
+
+.header__row {
+  display: flex;
+}
+
+.header__home {
+  @media (max-width: calc(48em - 1px)) {
+    margin-inline: auto;
+  }
+}
+
+.header__logo {
+  width: 8.75rem;
+  height: 2.1875rem;
+}

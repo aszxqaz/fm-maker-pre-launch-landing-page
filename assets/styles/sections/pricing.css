@@ -1,0 +1,52 @@
+.pricing {
+  margin-block-end: 5rem;
+
+  @media (min-width: 48em) {
+    margin-block-end: 6rem;
+  }
+
+  @media (min-width: 90em) {
+    margin-block-end: 10rem;
+  }
+}
+
+.pricing__header {
+  text-align: center;
+  margin-block-end: clamp(5rem, 4.046rem + 4.07vw, 6rem);
+
+  @media (min-width: 48em) {
+    margin-block-end: clamp(6rem, 4.86rem + 2.4vw, 7rem);
+  }
+}
+
+.pricing__plans {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 5rem;
+
+  @media (min-width: 70em) {
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 1.875rem;
+  }
+}
+
+.pricing__plan {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    left: 37px;
+    top: 0;
+    transform: translateY(-50%);
+  }
+}
+
+.pricing__plan:nth-child(1)::after {
+  content: url("../../images/icon-free.svg");
+}
+
+.pricing__plan:nth-child(2)::after {
+  content: url("../../images/icon-paid.svg");
+}

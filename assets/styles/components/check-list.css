@@ -1,0 +1,17 @@
+.check-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.check-list li::before {
+  content: "";
+  flex-basis: 0.75rem;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  background-color: var(--marker-color, var(--color-neutral-0));
+  mask-image: url("../../images/icon-check.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
